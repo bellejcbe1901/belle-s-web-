@@ -15,3 +15,13 @@ const contactClose = document.getElementById("close-find-me-here")
 contactClose.addEventListener("click",function(){
     contactWindow.classList.add("hidden")
 });
+
+const aboutIcon = document.getElementById("icon-aboutme")
+aboutIcon.addEventListener("click", function (){
+    aboutWindow.classList.remove("hidden")
+});
+
+const contactsIcon = document.getElementById("icon-contacts")
+contactsIcon.addEventListener("click",function(){
+    contactWindow.classList.remove("hidden")
+});
