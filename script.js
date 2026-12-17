@@ -10,8 +10,8 @@ aboutClose.addEventListener("click",function() {
     aboutWindow.classList.add("hidden");
 });
 
-const contactWindow = document.getElementById("find-me-here")
-const contactClose = document.getElementById("close-find-me-here")
+const contactWindow = document.getElementById("contact")
+const contactClose = document.getElementById("close-contact")
 contactClose.addEventListener("click",function(){
     contactWindow.classList.add("hidden")
 });
@@ -25,3 +25,14 @@ const contactsIcon = document.getElementById("icon-contacts")
 contactsIcon.addEventListener("click",function(){
     contactWindow.classList.remove("hidden")
 });
+
+let topZ = 1;
+aboutWindow.addEventListener("pointerdown", function(){
+    topZ++
+    aboutWindow.style.zIndex = topZ;
+});
+contactWindow.addEventListener("pointerdown", function(){
+    topZ++
+    contactWindow.style.zIndex = topZ
+});
+
