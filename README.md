@@ -1,6 +1,7 @@
 # belle's web :3
 ![image of the website](images/webss.png)
 this is a personal website i built on vscode, using html, css tailwind and javascript. it's my first project, so i'm planning to add a few more windows, and make the whole website look more like a desktop
+this was initially made for phantom, but i decided to ship it on voyage instead (not shipped on phantom!)
 
 ## features
 - i have here some fun facts about me and some of my profiles online
