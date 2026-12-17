@@ -36,3 +36,46 @@ contactWindow.addEventListener("pointerdown", function(){
     contactWindow.style.zIndex = topZ
 });
 
+const aboutBar = document.getElementById("aboutbar");
+let dragging = false;
+let offsetX = 0;
+let offsetY = 0;
+
+aboutBar.addEventListener("pointerdown", function (e){
+    dragging = true;
+    offsetX = e.clientX - aboutWindow.offsetLeft;
+    offsetY = e.clientY - aboutWindow.offsetTop;
+})
+
+document.addEventListener("pointermove", function (e){
+    if(dragging){
+        aboutWindow.style.left = (e.clientX - offsetX) + "px";
+        aboutWindow.style.top = (e.clientY - offsetY) + "px";
+    }
+});
+
+document.addEventListener("pointerup", function(){
+    dragging = false;
+});
+
+const contactsBar = document.getElementById("contactsbar");
+let contactDragging = false;
+let contactOffsetX = 0;
+let contactOffsetY = 0;
+
+contactsBar.addEventListener("pointerdown", function(e){
+    contactDragging = true;
+    contactOffsetX = e.clientX - contactWindow.offsetLeft;
+    contactOffsetY = e.clientY - contactWindow.offsetTop;
+})
+
+document.addEventListener("pointermove", function (e){
+    if(contactDragging){
+        contactWindow.style.left = (e.clientX - contactOffsetX) + "px";
+        contactWindow.style.top = (e.clientY - contactOffsetY) + "px";
+    }
+});
+
+document.addEventListener("pointerup", function(){
+    contactDragging = false;
+});
