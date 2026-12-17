@@ -38,19 +38,19 @@ contactWindow.addEventListener("pointerdown", function(){
 
 const aboutBar = document.getElementById("aboutbar");
 let aboutDragging = false;
-let offsetX = 0;
-let offsetY = 0;
+let aboutOffsetX = 0;
+let aboutOffsetY = 0;
 
 aboutBar.addEventListener("pointerdown", function (e){
     aboutDragging = true;
-    offsetX = e.clientX - aboutWindow.offsetLeft;
-    offsetY = e.clientY - aboutWindow.offsetTop;
+    aboutOffsetX = e.clientX - aboutWindow.offsetLeft;
+    aboutOffsetY = e.clientY - aboutWindow.offsetTop;
 })
 
 document.addEventListener("pointermove", function (e){
     if(aboutDragging){
-        aboutWindow.style.left = (e.clientX - offsetX) + "px";
-        aboutWindow.style.top = (e.clientY - offsetY) + "px";
+        aboutWindow.style.left = (e.clientX - aboutOffsetX) + "px";
+        aboutWindow.style.top = (e.clientY - aboutOffsetY) + "px";
     }
 });
 
