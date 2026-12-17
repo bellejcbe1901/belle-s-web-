@@ -37,25 +37,25 @@ contactWindow.addEventListener("pointerdown", function(){
 });
 
 const aboutBar = document.getElementById("aboutbar");
-let dragging = false;
+let aboutDragging = false;
 let offsetX = 0;
 let offsetY = 0;
 
 aboutBar.addEventListener("pointerdown", function (e){
-    dragging = true;
+    aboutDragging = true;
     offsetX = e.clientX - aboutWindow.offsetLeft;
     offsetY = e.clientY - aboutWindow.offsetTop;
 })
 
 document.addEventListener("pointermove", function (e){
-    if(dragging){
+    if(aboutDragging){
         aboutWindow.style.left = (e.clientX - offsetX) + "px";
         aboutWindow.style.top = (e.clientY - offsetY) + "px";
     }
 });
 
 document.addEventListener("pointerup", function(){
-    dragging = false;
+    aboutDragging = false;
 });
 
 const contactsBar = document.getElementById("contactsbar");
